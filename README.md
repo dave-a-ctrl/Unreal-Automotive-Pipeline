@@ -1,5 +1,9 @@
 # Unreal Automotive Pipeline
 
+![A two-centimeter chassis lift clears the road at all four tires](media/demo.gif)
+
+[Video · 6 seconds](media/demo.mp4) · [Still image](media/cover.png) · [Portfolio](https://github.com/dave-a-ctrl/dave-a-ctrl)
+
 A production study in placing a vehicle on a mountain road, choosing camera positions and checking the resulting frames. This repository includes the numerical wheel-clearance step, isolated from the Unreal Editor.
 
 ~~~mermaid
