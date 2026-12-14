@@ -2,9 +2,7 @@
 
 [![Wheel clearance](https://github.com/dave-a-ctrl/Unreal-Automotive-Pipeline/actions/workflows/checks.yml/badge.svg?branch=main)](https://github.com/dave-a-ctrl/Unreal-Automotive-Pipeline/actions/workflows/checks.yml)
 
-![A two-centimeter chassis lift clears the road at all four tires](media/demo.gif)
-
-[Video · 6 seconds](media/demo.mp4) · [Still image](media/cover.png) · [Portfolio](https://github.com/dave-a-ctrl/dave-a-ctrl)
+[Portfolio](https://github.com/dave-a-ctrl/dave-a-ctrl)
 
 How high should a rigid car sit on an uneven road? Run [alignment.py](alignment.py) with Python to inspect the clearance at each tire. The diagram shows where this calculation fits into a larger Unreal Engine production.
 
