@@ -1,10 +1,10 @@
-# Unreal Automotive Pipeline
+# Unreal Automotive Pipeline · Wheel clearance
 
 ![A two-centimeter chassis lift clears the road at all four tires](media/demo.gif)
 
 [Video · 6 seconds](media/demo.mp4) · [Still image](media/cover.png) · [Portfolio](https://github.com/dave-a-ctrl/dave-a-ctrl)
 
-A production study in placing a vehicle on a mountain road, choosing camera positions and checking the resulting frames. This repository includes the numerical wheel-clearance step, isolated from the Unreal Editor.
+How high should a rigid car sit on an uneven road? Run [alignment.py](alignment.py) with Python to inspect the clearance at each tire. The diagram shows where this calculation fits into a larger Unreal Engine production.
 
 ~~~mermaid
 flowchart LR
@@ -14,6 +14,10 @@ flowchart LR
     D --> E[Selected path-traced views]
     E --> F[Image fidelity review]
 ~~~
+
+## My contribution
+
+I investigated wheel penetration on sloped roads. I used the highest of four required chassis positions and kept the remaining gaps visible for review. This repository isolates that calculation from the editor.
 
 ## Why the wheels sank
 
@@ -33,3 +37,11 @@ The synthetic example uses road heights of 1, 0, 1 and 2 cm. It raises the chass
 4. Repeat the traces after rotation, then check the final gaps before rendering.
 
 The Python example assumes the orientation and contacts are already known. It does not simulate suspension or include the editor project, vehicle assets or production automation. AI assisted with scripting and documentation.
+
+## Tests
+
+Run `python -m unittest -v` from the repository root.
+
+## Usage rights
+
+The [MIT license](LICENSE) covers my Python code, tests and original code examples. Documentation, artwork, images and video are excluded from the code license. All rights reserved where applicable. Third-party components retain their own licenses.
